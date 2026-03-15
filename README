@@ -1,0 +1,23 @@
+# 🚀 Point de contrôle : Mon Bilan du Bootcamp
+
+## 🌟 Prête pour une nouvelle étape professionnelle
+Aujourd'hui, je me sens vraiment prête et motivée à entamer une nouvelle étape dans mon parcours professionnel. Ce bootcamp a été un véritable tremplin pour moi. Au début, la création d'une application complète me paraissait être un défi immense, mais aujourd'hui, j'ai pris confiance en mes capacités. Je me sens capable de concevoir, développer et déployer des projets concrets, et j'ai hâte de mettre cette énergie et ce savoir-faire au service d'une entreprise en tant que développeuse web.
+
+## 💻 Mes réflexions et les compétences acquises
+Ce programme a été intense mais extrêmement formateur. Ce que je retiens le plus, c'est ma capacité à ne pas abandonner face aux bugs et à chercher des solutions. Voici les principales compétences que j'ai acquises et mises en pratique, notamment à travers mon projet E-commerce :
+
+### Compétences Techniques (Hard Skills) :
+* **Développement Backend :** Création d'API RESTful robustes et structurées avec **Node.js** et **Express.js**.
+* **Base de données :** Création, modélisation et gestion des données NoSQL avec **MongoDB** et **Mongoose**.
+* **Architecture logicielle :** Maîtrise de l'architecture **MVC** (Modèles, Vues, Contrôleurs) pour avoir un code propre et maintenable.
+* **Sécurité & Authentification :** Hachage des mots de passe avec **Bcrypt**, et gestion des connexions sécurisées via les tokens **JWT** (JSON Web Tokens).
+* **Gestion des rôles :** Création de middlewares personnalisés pour protéger les routes selon les utilisateurs (Admin, Vendeur, Client).
+* **Gestion des fichiers :** Upload et stockage d'images directement sur le cloud grâce à **Multer** et **Cloudinary**.
+
+### Compétences Humaines (Soft Skills) :
+* **Débogage (Debugging) :** J'ai appris à lire les erreurs dans le terminal, à isoler les problèmes (Postman vs Code) et à les corriger étape par étape.
+* **Persévérance :** Chercher pendant des heures pour résoudre un problème complexe et ne rien lâcher.
+* **Autonomie :** Savoir chercher la bonne information et structurer mon travail.
+
+## 🎯 Conclusion
+Je suis très fière du chemin parcouru. Ce bootcamp m'a donné des bases techniques solides et un véritable esprit de développeuse (logique, patience et rigueur). Merci pour l'accompagnement tout au long de cette formation !
